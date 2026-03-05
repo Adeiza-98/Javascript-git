@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  
+  
+   <button onclick="
+      console.log(`Cart quantity: ${cartQuantity}`);
+    ">Show Quantity</button>
+
+    <button onclick="
+     UpdateCartQuantity += 1 ;
+;
+    ">Add to Cart</button>
+
+    <button onclick="
+     UpdateCartQuantity += 2;
+    
+    ">+2</button>
+
+    <button onclick="
+      UpdateCartQuantity += 3;
+
+    ">+3</button>
+
+    <button onclick="
+      if(cartQuantity => 10  ){
+        console.log('Quantity is Full')
+        return
+      }
+      UpdateCartQuantity += 4;
+   
+    ">+4</button>
+
+    <button onclick="
+      UpdateCartQuantity += 5;
+    
+    ">5</button>
+
+    <!-- vvv This code was changed. vvv -->
+    <button onclick="
+   UpdateCartQuantity--;
+    
+      ">Remove from cart</button>
+
+    <button onclick="
+     UpdateCartQuantity -2;
+
+    ">-2</button>
+
+    <button onclick="
+     UpdateCartQuantity -3;
+   
+    ">-3</button>
+    <!-- ^^^ This code was changed. ^^^ -->
+
+    <button onclick="
+     UpdateCartQuantity = 0;
+     
+    ">Reset Cart</button>
+
+
+    <script>
+     let cartQuantity = ''
+
+     function UpdateCartQuantity (value){
+
+      if(cartQuantity == 40) {
+        alert ('The cart is full');
+        return;
+      }
+          cartQuantity += value
+
+          console.log('Cart was reset.');
+          console.log(`Cart quantity: ${cartQuantity}`);
+     }
+                                                                                  
+          //  let cartQuantity = 10;
+          //  if cartQuantity < 10;
+       
+    </script> 
+
+
+
+       
+    </script> 
+  
+</body>
+</html>
